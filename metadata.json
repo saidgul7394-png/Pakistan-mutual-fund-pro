@@ -1,0 +1,6 @@
+{
+  "name": "Pakistan Mutual Funds Pro",
+  "description": "Pakistan's most comprehensive Mutual Fund, PSX, and Investment platform. Real-time metrics, portfolio tracking, and AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
